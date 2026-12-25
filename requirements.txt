@@ -1,4 +1,6 @@
 
+
 Flask
 PyMuPDF
 python-docx
+gunicorn
