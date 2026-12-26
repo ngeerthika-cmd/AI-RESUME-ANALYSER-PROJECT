@@ -70,7 +70,7 @@ py app.py
 
 Open this address in your browser:
 
-http://127.0.0.1:5000
+https://ai-resume-analyser-project-cj5m.onrender.com
 
 ## How to Use
 
